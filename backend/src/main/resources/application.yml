@@ -46,6 +46,9 @@ management:
   endpoint:
     health:
       show-details: never
+  health:
+    mail:
+      enabled: ${MAIL_HEALTH_ENABLED:false}
 
 learnova:
   frontend-base-url: ${FRONTEND_BASE_URL:http://localhost:5173}
