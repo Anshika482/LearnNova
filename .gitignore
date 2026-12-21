@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+frontend/dist/
+frontend/.vite/
+backend/target/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Uploads & Local Storage
+uploads/
+backend/uploads/
+data/
+
+# IDE & OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Logs & Test artifacts
+*.log
+*.zip
+coverage/
+playwright-report/
+test-results/

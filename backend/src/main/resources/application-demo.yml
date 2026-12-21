@@ -1,0 +1,11 @@
+learnova:
+  email:
+    mode: ${EMAIL_MODE:local}
+    dev-mailbox-enabled: ${EMAIL_DEV_MAILBOX_ENABLED:true}
+  ai:
+    provider: ${AI_PROVIDER:local}
+  demo:
+    enabled: true
+logging:
+  level:
+    com.learnova: INFO

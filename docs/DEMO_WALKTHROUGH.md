@@ -1,0 +1,10 @@
+# Learnova — 5–8 Minute Reviewer Demo Walkthrough
+
+1. **Landing Page (0:30)** — Open `/` to view the hero, grounded AI evidence preview, features, workflow, and live published courses loaded from the database.
+2. **Role-Based Demo Login (0:45)** — Open `/login`. Show the three cards under **Explore Demo Accounts** (`Student Demo`, `Instructor Demo`, `Admin Demo`). Click **Use Instructor Demo** → confirm credentials auto-populate → click **Login**.
+3. **Instructor Course & Document Upload (1:15)** — Visit **Courses** and **Documents**. Upload one of the sample files (converted to PDF/DOCX) or inspect extracted sections of `DBMS_Normalization_and_Transactions.pdf`.
+4. **AI Quiz Studio & Source Evidence Review (1:30)** — Open **AI Quiz Studio**, select a course and READY document, generate 3–5 questions. Open **Question Review**, click **Inspect Source Evidence** to show the verified verbatim excerpt and page reference, edit or approve a draft question.
+5. **Assessments & Class Performance Heatmap (1:00)** — Visit **Assessments** to show publishing rules and submission counts, then open **Class Heatmap** to highlight color-coded topic gaps and rule-based insights.
+6. **Student Demo Journey (1:45)** — Log out → click **Use Student Demo** → log in. Show the Student Dashboard, open **Learning Gaps** (`Loops and Arrays` & `Normalization` flagged), launch **Practice Lab**, complete a targeted practice set, and watch mastery update live. Then open **Assessments** → attempt `Networking Protocols Checkpoint` with the server-validated countdown timer and autosave, submit, and inspect the topic-breakdown results page.
+7. **Admin Approval Workflow (1:00)** — Log out → click **Use Admin Demo** → log in. Open **Approvals**, approve `Prof. Rohan Kulkarni`, and inspect **Audit Logs**. (Optionally click **Reset Demo Data** on Admin Dashboard to restore the baseline.)
+8. **Optional Auth Verification (0:45)** — Show **Register** validation + password strength indicator, **Verify Email** OTP flow (with Local Dev Mailbox notice), and **Forgot Password** reset flow.
