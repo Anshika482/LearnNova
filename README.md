@@ -5,6 +5,9 @@ Learnova is a full-stack, SaaS-grade Learning Management System that transforms 
 Built with **Java 21 + Spring Boot 3**, **React + TypeScript + Vite + Tailwind CSS**, **MySQL 8 + Flyway**, and **Google Gemini AI**.
 
 ---
+ProtoType Link - https://learnova-frontend-q6no.onrender.com
+
+ProtoType Working Video - https://drive.google.com/file/d/1_YXU_o61Mm0dR_IAM7yEVl2cKDh96-vt/view?usp=drivesdk
 
 ## Problem Statement & Solution
 
